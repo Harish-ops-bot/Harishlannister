@@ -1,0 +1,690 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  undefined: undefined;
+  line-height: inherit;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji';
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  undefined: undefined;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+
+html,
+:host {
+  line-height: 1.5;
+  undefined: undefined;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+
+hr {
+  height: 0;
+  undefined: undefined;
+  color: inherit;
+  border-top-width: 1px;
+}
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  undefined: undefined;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+table {
+  text-indent: 0;
+  undefined: undefined;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  undefined: undefined;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  undefined: undefined;
+  background-color: transparent;
+  background-image: none;
+}
+
+:-moz-focusring {
+  outline: auto;
+}
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+progress {
+  vertical-align: baseline;
+}
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  undefined: undefined;
+  outline-offset: -2px;
+}
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  undefined: undefined;
+  font: inherit;
+}
+
+summary {
+  display: list-item;
+}
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+dialog {
+  padding: 0;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  undefined: undefined;
+  color: #9ca3af;
+}
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+:disabled {
+  cursor: default;
+}
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  undefined: undefined;
+  vertical-align: middle;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+[hidden] {
+  display: none;
+}
+
+.navbar-links a {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#simple-starbucks-menu .ssm-wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+#simple-starbucks-menu .ssm-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+#simple-starbucks-menu .ssm-header img {
+  width: 36px;
+  height: 36px;
+  color: #1e3932;
+  flex: 0 0 auto;
+}
+
+#simple-starbucks-menu #ssm-title {
+  margin: 0;
+  color: #1e3932;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.2px;
+}
+
+#simple-starbucks-menu .ssm-note {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+#simple-starbucks-menu .ssm-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+#simple-starbucks-menu .ssm-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+#simple-starbucks-menu .ssm-item {
+  display: grid;
+  align-items: start;
+  justify-content: space-between;
+  padding: 18px 18px;
+  transition: background-color 160ms ease, transform 160ms ease;
+  grid-template-columns: 220px 1fr auto;
+  gap: 14px;
+  grid-template-rows: auto;
+}
+
+#simple-starbucks-menu .ssm-item+.ssm-item {
+  border-top: 1px solid #f1f5f9;
+}
+
+#simple-starbucks-menu .ssm-item:hover {
+  background-color: #f8fafc;
+}
+
+#simple-starbucks-menu .ssm-name {
+  color: #1e3932;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  font-size: 1.15rem;
+  order: 2;
+}
+
+#simple-starbucks-menu .ssm-price {
+  color: #1e3932;
+  font-weight: 700;
+  margin-left: 16px;
+  white-space: nowrap;
+  font-size: 1.05rem;
+  margin: 0;
+  justify-self: end;
+  margin-top: 2px;
+}
+
+#simple-starbucks-menu .ssm-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #fafafa;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+#simple-starbucks-menu .ssm-footer a {
+  color: #1e3932;
+  text-decoration: underline;
+  transition: color 160ms ease;
+}
+
+#simple-starbucks-menu .ssm-footer a:hover {
+  color: #0f261f;
+}
+
+.ssm-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.ssm-thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 0.4rem;
+  object-fit: cover;
+  flex: 0 0 auto;
+  background: #f1f5f9;
+}
+
+.ssm-item {
+  padding: 16px 18px;
+}
+
+.ssm-name {
+  line-height: 1.4;
+}
+
+.ssm-desc {
+  color: #6b7280;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+#ip51s8 .ssm-thumb {
+  display: none;
+}
+
+#ip51s8 .ssm-desc {
+  display: none;
+}
+
+#ip51s8 .ssm-item {
+  padding: 12px 14px;
+}
+
+#ip51s8 .ssm-left {
+  gap: 0;
+}
+
+#ip51s8 .ssm-name {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1e3932;
+}
+
+#ip51s8 .ssm-price {
+  color: #1e3932;
+  font-weight: 600;
+}
+
+#ip51s8 .ssm-item:hover {
+  background-color: #f8fafc;
+}
+
+#ip51s8 .ssm-footer {
+  font-size: 0.95rem;
+}
+
+#simple-starbucks-menu .ssm-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+#simple-starbucks-menu .ssm-thumb {
+  position: relative;
+  height: 140px;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  width: 220px;
+  flex: 0 0 auto;
+}
+
+#simple-starbucks-menu .ssm-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#simple-starbucks-menu .ssm-content {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+#simple-starbucks-menu .ssm-desc {
+  color: #374151;
+  font-size: 0.98rem;
+  line-height: 1.6rem;
+  order: 0;
+}
+
+#simple-starbucks-menu .ssm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background-color: #e9f5f0;
+  color: #1e3932;
+  font-size: 0.85rem;
+  font-weight: 600;
+  width: fit-content;
+  order: 1;
+  align-self: flex-start;
+}
+
+.thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gjs-t-body {
+  background-color: inherit;
+  color: inherit;
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+.gjs-t-h1 {
+  color: var(--gjs-t-color-secondary);
+  font-size: 1.5rem;
+  line-height: 2.5rem;
+}
+
+#simple-starbucks-menu-2 .ssm-item {
+  grid-template-columns: 300px 1fr auto;
+}
+
+#simple-starbucks-menu-2 .ssm-thumb {
+  width: 300px;
+  height: 200px;
+}
+
+#i0gj8p {
+  color: black;
+  position: relative;
+  left: 380px;
+}
+
+@media (max-width: 992px) {
+  #simple-starbucks-menu .ssm-item {
+    padding: 16px 14px;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    grid-template-rows: auto auto auto;
+  }
+
+  .ssm-thumb {
+    width: 56px;
+    height: 56px;
+  }
+
+  .ssm-left {
+    gap: 12px;
+  }
+
+  .ssm-item {
+    padding: 14px 16px;
+  }
+
+  .ssm-desc {
+    font-size: 0.94rem;
+  }
+
+  #ip51s8 .ssm-item {
+    padding: 11px 12px;
+  }
+
+  #ip51s8 .ssm-name {
+    font-size: 0.98rem;
+  }
+
+  #simple-starbucks-menu .ssm-thumb {
+    height: 180px;
+    width: 100%;
+  }
+
+  #simple-starbucks-menu .ssm-name {
+    font-size: 1.08rem;
+  }
+
+  #simple-starbucks-menu .ssm-price {
+    margin-top: 0;
+    justify-self: start;
+  }
+
+  #simple-starbucks-menu-2 .ssm-item {
+    grid-template-columns: 1fr;
+  }
+
+  #simple-starbucks-menu-2 .ssm-thumb {
+    width: 100%;
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  #simple-starbucks-menu .ssm-header img {
+    width: 28px;
+    height: 28px;
+  }
+
+  #simple-starbucks-menu #ssm-title {
+    font-size: 1.25rem;
+    line-height: 1.9rem;
+  }
+
+  #simple-starbucks-menu .ssm-price {
+    margin-left: 12px;
+    justify-self: start;
+    margin-top: 6px;
+    font-size: 1rem;
+  }
+
+  .ssm-thumb {
+    width: 48px;
+    height: 48px;
+  }
+
+  .ssm-left {
+    gap: 10px;
+  }
+
+  .ssm-item {
+    padding: 13px 14px;
+  }
+
+  .ssm-desc {
+    font-size: 0.92rem;
+  }
+
+  #ip51s8 .ssm-item {
+    padding: 10px 12px;
+  }
+
+  #ip51s8 .ssm-name {
+    font-size: 0.96rem;
+  }
+
+  #ip51s8 .ssm-price {
+    margin-left: 10px;
+  }
+
+  #simple-starbucks-menu .ssm-item {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    padding: 12px 12px;
+    gap: 10px;
+  }
+
+  #simple-starbucks-menu .ssm-thumb {
+    height: 200px;
+    border-radius: 0.3rem;
+  }
+
+  #simple-starbucks-menu .ssm-name {
+    font-size: 1.02rem;
+  }
+
+  #simple-starbucks-menu-2 .ssm-thumb {
+    height: 240px;
+  }
+}
